@@ -1,0 +1,366 @@
+[
+ {
+  "id": "banda-aceh",
+  "name": "Banda Aceh",
+  "island": "Sumatra",
+  "lat": 5.55,
+  "lon": 95.32,
+  "gnss": null,
+  "box": [
+   95.22,
+   5.48,
+   95.42,
+   5.65
+  ]
+ },
+ {
+  "id": "medan",
+  "name": "Medan",
+  "island": "Sumatra",
+  "lat": 3.7,
+  "lon": 98.68,
+  "gnss": null,
+  "box": [
+   98.55,
+   3.55,
+   98.85,
+   3.85
+  ]
+ },
+ {
+  "id": "batam",
+  "name": "Batam",
+  "island": "Sumatra",
+  "lat": 1.1,
+  "lon": 104.03,
+  "gnss": null,
+  "box": [
+   103.92,
+   0.98,
+   104.15,
+   1.2
+  ]
+ },
+ {
+  "id": "padang",
+  "name": "Padang",
+  "island": "Sumatra",
+  "lat": -0.92,
+  "lon": 100.36,
+  "gnss": null,
+  "box": [
+   100.27,
+   -1.02,
+   100.45,
+   -0.8
+  ]
+ },
+ {
+  "id": "bengkulu",
+  "name": "Bengkulu",
+  "island": "Sumatra",
+  "lat": -3.8,
+  "lon": 102.27,
+  "gnss": null,
+  "box": [
+   102.2,
+   -3.9,
+   102.36,
+   -3.72
+  ]
+ },
+ {
+  "id": "bandar-lampung",
+  "name": "Bandar Lampung",
+  "island": "Sumatra",
+  "lat": -5.45,
+  "lon": 105.27,
+  "gnss": null,
+  "box": [
+   105.18,
+   -5.53,
+   105.36,
+   -5.38
+  ]
+ },
+ {
+  "id": "jakarta",
+  "name": "Jakarta",
+  "lat": -6.11,
+  "lon": 106.85,
+  "gnss": "CJKT",
+  "box": [
+   106.62,
+   -6.24,
+   107.06,
+   -5.98
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "cirebon",
+  "name": "Cirebon",
+  "lat": -6.72,
+  "lon": 108.56,
+  "gnss": "CCIR",
+  "box": [
+   108.44,
+   -6.82,
+   108.68,
+   -6.62
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "tegal",
+  "name": "Tegal",
+  "lat": -6.86,
+  "lon": 109.14,
+  "gnss": "CTGL",
+  "box": [
+   109.02,
+   -6.95,
+   109.26,
+   -6.8
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "pekalongan",
+  "name": "Pekalongan",
+  "lat": -6.88,
+  "lon": 109.67,
+  "gnss": "CPKL",
+  "box": [
+   109.55,
+   -6.98,
+   109.79,
+   -6.82
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "semarang",
+  "name": "Semarang",
+  "lat": -6.96,
+  "lon": 110.42,
+  "gnss": "CSEM",
+  "box": [
+   110.28,
+   -7.05,
+   110.56,
+   -6.9
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "surabaya",
+  "name": "Surabaya",
+  "lat": -7.25,
+  "lon": 112.75,
+  "gnss": "CSBY",
+  "box": [
+   112.6,
+   -7.36,
+   112.86,
+   -7.15
+  ],
+  "island": "Jawa"
+ },
+ {
+  "id": "denpasar",
+  "name": "Denpasar",
+  "island": "Bali & Nusa Tenggara",
+  "lat": -8.7,
+  "lon": 115.22,
+  "gnss": null,
+  "box": [
+   115.12,
+   -8.82,
+   115.3,
+   -8.6
+  ]
+ },
+ {
+  "id": "mataram",
+  "name": "Mataram",
+  "island": "Bali & Nusa Tenggara",
+  "lat": -8.58,
+  "lon": 116.1,
+  "gnss": null,
+  "box": [
+   116.03,
+   -8.66,
+   116.17,
+   -8.52
+  ]
+ },
+ {
+  "id": "kupang",
+  "name": "Kupang",
+  "island": "Bali & Nusa Tenggara",
+  "lat": -10.17,
+  "lon": 123.6,
+  "gnss": null,
+  "box": [
+   123.52,
+   -10.24,
+   123.68,
+   -10.1
+  ]
+ },
+ {
+  "id": "pontianak",
+  "name": "Pontianak",
+  "island": "Kalimantan",
+  "lat": -0.02,
+  "lon": 109.33,
+  "gnss": null,
+  "box": [
+   109.1,
+   -0.12,
+   109.42,
+   0.1
+  ]
+ },
+ {
+  "id": "banjarmasin",
+  "name": "Banjarmasin",
+  "island": "Kalimantan",
+  "lat": -3.32,
+  "lon": 114.59,
+  "gnss": null,
+  "box": [
+   114.42,
+   -3.55,
+   114.7,
+   -3.22
+  ]
+ },
+ {
+  "id": "balikpapan",
+  "name": "Balikpapan",
+  "island": "Kalimantan",
+  "lat": -1.26,
+  "lon": 116.83,
+  "gnss": null,
+  "box": [
+   116.75,
+   -1.32,
+   116.95,
+   -1.15
+  ]
+ },
+ {
+  "id": "makassar",
+  "name": "Makassar",
+  "island": "Sulawesi",
+  "lat": -5.14,
+  "lon": 119.42,
+  "gnss": null,
+  "box": [
+   119.36,
+   -5.25,
+   119.52,
+   -5.05
+  ]
+ },
+ {
+  "id": "palu",
+  "name": "Palu",
+  "island": "Sulawesi",
+  "lat": -0.89,
+  "lon": 119.86,
+  "gnss": null,
+  "box": [
+   119.78,
+   -0.98,
+   119.95,
+   -0.78
+  ]
+ },
+ {
+  "id": "kendari",
+  "name": "Kendari",
+  "island": "Sulawesi",
+  "lat": -3.97,
+  "lon": 122.55,
+  "gnss": null,
+  "box": [
+   122.45,
+   -4.05,
+   122.65,
+   -3.92
+  ]
+ },
+ {
+  "id": "manado",
+  "name": "Manado",
+  "island": "Sulawesi",
+  "lat": 1.48,
+  "lon": 124.84,
+  "gnss": null,
+  "box": [
+   124.78,
+   1.4,
+   124.92,
+   1.56
+  ]
+ },
+ {
+  "id": "ternate",
+  "name": "Ternate",
+  "island": "Maluku & Papua",
+  "lat": 0.79,
+  "lon": 127.38,
+  "gnss": null,
+  "box": [
+   127.32,
+   0.73,
+   127.42,
+   0.88
+  ]
+ },
+ {
+  "id": "ambon",
+  "name": "Ambon",
+  "island": "Maluku & Papua",
+  "lat": -3.69,
+  "lon": 128.18,
+  "gnss": null,
+  "box": [
+   128.1,
+   -3.78,
+   128.3,
+   -3.6
+  ]
+ },
+ {
+  "id": "sorong",
+  "name": "Sorong",
+  "island": "Maluku & Papua",
+  "lat": -0.88,
+  "lon": 131.27,
+  "gnss": null,
+  "box": [
+   131.2,
+   -0.95,
+   131.35,
+   -0.82
+  ]
+ },
+ {
+  "id": "jayapura",
+  "name": "Jayapura",
+  "island": "Maluku & Papua",
+  "lat": -2.54,
+  "lon": 140.7,
+  "gnss": null,
+  "box": [
+   140.62,
+   -2.62,
+   140.78,
+   -2.48
+  ]
+ }
+]
