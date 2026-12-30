@@ -1,7 +1,7 @@
 :root {
   --ink: #0f1d2c;
   --ink-2: #3d4c5c;
-  --muted: #66768a;
+  --muted: #5b6a7d;
   --line: #e2e7ed;
   --soft: #f2f5f8;
   --panel: rgb(255 255 255 / 0.94);
@@ -166,6 +166,7 @@ button {
 
 .brand .link {
   margin-left: auto;
+  min-height: 24px;
 }
 
 .link {
@@ -620,7 +621,7 @@ button {
 }
 
 .area-now {
-  color: #c25e1c;
+  color: #a94e14;
 }
 
 .result[aria-busy='true'] .areas dd {
@@ -657,7 +658,7 @@ button {
 }
 
 .chart text {
-  font-size: 10.5px;
+  font-size: 11px;
   fill: var(--muted);
   font-variant-numeric: tabular-nums;
 }
